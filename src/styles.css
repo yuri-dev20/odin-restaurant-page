@@ -9,7 +9,7 @@
 }
 
 body {
-    background: #e5e0e0;
+    background: #0f0d0d;
 }
 
 header {
@@ -19,7 +19,9 @@ header {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-
+    position: sticky;
+    top: 0;          
+    z-index: 1000;   
 }
 
 header nav {
@@ -35,5 +37,12 @@ header button {
     color: var(--snow-color);
     border: 2px solid var(--snow-color);
     border-radius: 10px;
+    cursor: pointer;
 }
 
+#content {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

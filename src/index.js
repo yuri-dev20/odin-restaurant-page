@@ -1,17 +1,19 @@
 import "./styles.css";
-import odinImageLogo from "./odin-lined.png";
 
-const header = document.querySelector("#navigation");
+import { loadHeaderLogo } from "./headerlogo.js";
+import { loadHome } from "./home.js";
 
-const image = document.createElement("img");
-image.src = odinImageLogo;
-image.style.width = "50px";
-image.style.height = "50px";
+const content = document.querySelector("#content");
+const navigation = document.querySelector("#navigation");
 
-const imageContainer = document.createElement("div");
-imageContainer.style.padding = "10px";
+navigation.prepend(loadHeaderLogo());
 
-imageContainer.appendChild(image);
-header.prepend(imageContainer);
+content.innerHTML = "";
+content.appendChild(loadHome());
 
-console.log("Hello, World!");
+const btnHome = document.querySelector("#btn-home");
+
+btnHome.addEventListener("click", () => {
+    content.innerHtml = "";
+    content.appendChild(loadHome());
+});
