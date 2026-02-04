@@ -8,7 +8,7 @@ export function loadMenu() {
 
     const title = document.createElement("h2");
     title.textContent = "MENU";
-    title.classList.add("title");
+    title.classList.add("menu-title");
 
     const foodContainer = document.createElement("div");
     foodContainer.classList.add("food-container");
